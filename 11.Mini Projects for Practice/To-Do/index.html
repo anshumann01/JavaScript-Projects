@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Todo App UI (Dark & Minimal)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: system-ui, sans-serif;
+      }
+
+      body {
+        min-height: 100vh;
+        background: #121212; /* SOFT DARK */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+      }
+
+      .todo-container {
+        width: 100%;
+        max-width: 420px;
+        background: #1f1f1f; /* Slightly lighter dark */
+        padding: 2rem;
+        border-radius: 14px;
+        box-shadow: 0 12px 25px rgba(0, 0, 0, 0.45);
+        border: 1px solid #2b2b2b;
+      }
+
+      h2 {
+        text-align: center;
+        margin-bottom: 1.5rem;
+        font-size: 1.8rem;
+        font-weight: 600;
+        color: #e5e5e5;
+      }
+
+      .input-area {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 1.2rem;
+      }
+
+      .input-area input {
+        flex: 1;
+        padding: 12px 14px;
+        border: 1px solid #3a3a3a;
+        background: #2a2a2a;
+        color: #f5f5f5;
+        border-radius: 8px;
+        font-size: 1rem;
+        outline: none;
+        transition: 0.2s;
+      }
+
+      .input-area input::placeholder {
+        color: #999;
+      }
+
+      .input-area input:focus {
+        border-color: #4c8bf5;
+        box-shadow: 0 0 6px rgba(76, 139, 245, 0.4);
+      }
+
+      .input-area button {
+        padding: 12px 18px;
+        background: #4c8bf5; /* Soft blue */
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: 0.2s;
+        white-space: nowrap;
+      }
+
+      .input-area button:hover {
+        background: #3e73cc;
+      }
+
+      ul {
+        list-style: none;
+        margin-top: 1rem;
+      }
+
+      li {
+        background: #2a2a2a;
+        padding: 12px 14px;
+        border-radius: 8px;
+        margin-bottom: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 1rem;
+        color: #e5e5e5;
+        border-left: 6px solid #4c8bf5; /* Blue accent */
+        transition: 0.2s;
+      }
+
+      li:hover {
+        background: #333;
+      }
+
+      .delete-btn {
+        background: #e74c3c;
+        color: #fff;
+        padding: 6px 10px;
+        border-radius: 6px;
+        cursor: pointer;
+        border: none;
+        font-size: 0.9rem;
+        transition: 0.2s;
+      }
+
+      .delete-btn:hover {
+        background: #c0392b;
+      }
+
+      .empty-message {
+        text-align: center;
+        font-size: 0.95rem;
+        color: #888;
+        margin-top: 1rem;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="todo-container">
+      <h2>ToDo List</h2>
+
+      <div class="input-area">
+        <input type="text" id="todo-input" placeholder="Enter a new task..." />
+        <button id="add-btn">Add</button>
+      </div>
+
+      <ul id="todo-list"></ul>
+
+      <p class="empty-message" id="empty-msg">No tasks added yet.</p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

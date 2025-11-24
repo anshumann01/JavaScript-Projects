@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Calculator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: system-ui, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #121212;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .calc-container {
+      width: 320px;
+      background: #1f1f1f;
+      padding: 1.7rem;
+      border-radius: 12px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+      border: 1px solid #2b2b2b;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 1rem;
+      color: #e5e5d5;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px 10px;
+      border-radius: 8px;
+      border: 1px solid #333;
+      background: #2b2b2b;
+      color: white;
+      font-size: 1.1rem;
+      margin-bottom: 12px;
+      outline: none;
+    }
+
+    input:focus {
+      border-color: #4c8bf5;
+    }
+
+    .btn-group {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    button {
+      padding: 12px 15px;
+      background: #4c8bf5;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: #3c6dcc;
+    }
+
+    #result {
+      margin-top: 1rem;
+      font-size: 1.3rem;
+      color: #e5e5e5;
+      text-align: center;
+      min-height: 28px;
+    }
+
+    #clear-btn {
+      margin-top: 10px;
+      background: #e74c3c;
+    }
+
+    #clear-btn:hover {
+      background: #c0392b;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="calc-container">
+    <h2>Simple Calculator</h2>
+
+    <input type="number" id="num1" placeholder="Enter number 1">
+    <input type="number" id="num2" placeholder="Enter number 2">
+
+    <div class="btn-group">
+      <button id="add">Add</button>
+      <button id="sub">Subtract</button>
+      <button id="mul">Multiply</button>
+      <button id="div">Divide</button>
+    </div>
+
+    <button id="clear-btn">Clear</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

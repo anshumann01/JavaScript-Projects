@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Counter App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1d2671, #c33764);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .counter-container {
+      background: #111827;
+      color: #e5e7eb;
+      padding: 2.5rem 2.8rem;
+      border-radius: 18px;
+      box-shadow:
+        0 20px 35px rgba(0, 0, 0, 0.5),
+        0 0 0 1px rgba(255, 255, 255, 0.03);
+      max-width: 360px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .counter-title {
+      font-size: 1.2rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #9ca3af;
+      margin-bottom: 0.8rem;
+    }
+
+    .counter-label {
+      font-size: 0.9rem;
+      color: #6b7280;
+      margin-bottom: 1.6rem;
+    }
+
+    .counter-value {
+      font-size: 4rem;
+      font-weight: 700;
+      margin-bottom: 1.8rem;
+      color: #f9fafb;
+    }
+
+    .buttons-row {
+      display: flex;
+      gap: 0.75rem;
+      justify-content: center;
+      margin-bottom: 1.2rem;
+    }
+
+    button {
+      border: none;
+      outline: none;
+      cursor: pointer;
+      padding: 0.7rem 1.3rem;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.3rem;
+      white-space: nowrap;
+    }
+
+    .btn-decrease {
+      background: #111827;
+      color: #f97373;
+      border: 1px solid #4b5563;
+    }
+
+    .btn-increase {
+      background: #22c55e;
+      color: #052e16;
+      box-shadow: 0 6px 16px rgba(34, 197, 94, 0.4);
+    }
+
+    .btn-reset {
+      background: #1f2937;
+      color: #e5e7eb;
+      border: 1px solid #4b5563;
+      width: 100%;
+      margin-top: 0.4rem;
+    }
+
+    button:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    .btn-decrease:hover {
+      background: #0f172a;
+      border-color: #f97373;
+    }
+
+    .btn-increase:hover {
+      background: #16a34a;
+    }
+
+    .btn-reset:hover {
+      background: #111827;
+    }
+
+    button:active {
+      transform: translateY(0);
+      box-shadow: none;
+    }
+
+    .hint {
+      margin-top: 0.8rem;
+      font-size: 0.75rem;
+      color: #6b7280;
+    }
+
+    @media (max-width: 480px) {
+      .counter-container {
+        margin: 1rem;
+        padding: 2rem 1.8rem;
+      }
+
+      .counter-value {
+        font-size: 3.2rem;
+      }
+
+      .buttons-row {
+        flex-direction: column;
+      }
+
+      .buttons-row button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="counter-container">
+    <div class="counter-title">Simple Counter</div>
+
+    <div id="counter" class="counter-value"></div>
+
+    <div class="buttons-row">
+      <button id="decrease" class="btn-decrease">− Decrease</button>
+      <button id="increase" class="btn-increase">+ Increase</button>
+    </div>
+
+    <button id="reset" class="btn-reset">Reset</button>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
